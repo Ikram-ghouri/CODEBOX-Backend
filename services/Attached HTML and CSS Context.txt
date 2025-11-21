@@ -1,0 +1,437 @@
+Attached HTML and CSS Context
+
+<div class="scrum-dashboard"><header class="scrum-header"><div class="logo">CodeBox</div><div class="header-right"></div></header><aside class="sidebar"><div class="sidebar-top"><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg></span><span class="sidebar-text">Dashboard</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></span><span class="sidebar-text">Product Backlog</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-8.61"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg></span><span class="sidebar-text">Sprint Backlog</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="sidebar-text">Product Increment</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle><path d="M12 1v6M12 17v6"></path></svg></span><span class="sidebar-text">Product Goal</span></button><button class="active "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"></path></svg></span><span class="sidebar-text">Sprint Ceremonies</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></span><span class="sidebar-text">Chat</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></span><span class="sidebar-text">Calls</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span><span class="sidebar-text">Files</span></button><button class=" "><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.65 14.39L12 22.13 1.35 14.39a.84.84 0 0 1-.3-.94l1.22-3.78 2.44-7.51A.42.42 0 0 1 4.82 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.49h8.1l2.44-7.51A.42.42 0 0 1 18.6 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.51L23 13.45a.84.84 0 0 1-.35.94z"></path></svg></span><span class="sidebar-text">GitLab</span></button></div><button class=" logout"><span class="sidebar-icon"><svg class="sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3H3v18h7M16 17l5-5-5-5M21 12H9"></path></svg></span><span class="sidebar-text">Logout</span></button></aside><main><div class="main-content-wrapper"><h2 class="page-heading">Sprint Ceremonies</h2><div class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation0 MuiAlert-root MuiAlert-colorError MuiAlert-standardError MuiAlert-standard css-x7o5da-MuiPaper-root-MuiAlert-root" role="alert"><div class="MuiAlert-icon css-1ytlwq5-MuiAlert-icon"><svg class="MuiSvgIcon-root MuiSvgIcon-fontSizeInherit css-1vooibu-MuiSvgIcon-root" focusable="false" aria-hidden="true" viewBox="0 0 24 24" data-testid="ErrorOutlineIcon"><path d="M11 15h2v2h-2zm0-8h2v6h-2zm.99-5C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"></path></svg></div><div class="MuiAlert-message css-1pxa9xg-MuiAlert-message">Error loading sprint ceremonies</div></div></div></main></div>
+
+
+/* Matched Rule from user-agent */
+div {
+  display: block;
+}
+
+/* Matched Rule from user-agent */
+address, blockquote, center, div, figure, figcaption, footer, form, header, hr, legend, listing, main, p, plaintext, pre, summary, xmp, article, aside, h1, h2, h3, h4, h5, h6, hgroup, nav, section, search, table, caption, colgroup, col, thead, tbody, tfoot, tr, td, th, dir, dd, dl, dt, menu, ol, ul, li, bdi, output, [dir="ltr" i], [dir="rtl" i], [dir="auto" i] {
+  unicode-bidi: isolate;
+}
+
+/* Matched Rule from regular */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Matched Rule from regular */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Matched Rule from regular */
+.scrum-dashboard {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background-color);
+  background: radial-gradient(circle at top, #1a0040, #0d1117 70%);
+  background-attachment: fixed;
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Poppins, sans-serif;
+  background-image: radial-gradient(circle at center top, rgb(26, 0, 64), rgb(13, 17, 23) 70%);
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: initial;
+  background-attachment: fixed;
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Inherited from ancestor level 1 (user-agent) */
+div {
+  display: block;
+}
+
+/* Inherited from ancestor level 1 (user-agent) */
+address, blockquote, center, div, figure, figcaption, footer, form, header, hr, legend, listing, main, p, plaintext, pre, summary, xmp, article, aside, h1, h2, h3, h4, h5, h6, hgroup, nav, section, search, table, caption, colgroup, col, thead, tbody, tfoot, tr, td, th, dir, dd, dl, dt, menu, ol, ul, li, bdi, output, [dir="ltr" i], [dir="rtl" i], [dir="auto" i] {
+  unicode-bidi: isolate;
+}
+
+/* Inherited from ancestor level 1 (regular) */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Inherited from ancestor level 1 (regular) */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Inherited from ancestor level 2 (user-agent) */
+body {
+  display: block;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+
+/* Inherited from ancestor level 2 (regular) */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Inherited from ancestor level 2 (regular) */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Inherited from ancestor level 2 (regular) */
+body {
+  margin: 0;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+}
+
+/* Inherited from ancestor level 2 (regular) */
+body {
+  margin: 0;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+}
+
+/* Inherited from ancestor level 2 (regular) */
+body {
+  margin: 0;
+  background-color: var(--background-color);
+  background: radial-gradient(circle at top, #1a0040, #0d1117 70%);
+  background-attachment: fixed;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-color);
+  min-height: 100vh;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+  background-image: radial-gradient(circle at center top, rgb(26, 0, 64), rgb(13, 17, 23) 70%);
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: initial;
+  background-attachment: fixed;
+  font-family: Poppins, sans-serif;
+  color: var(--text-color);
+  min-height: 100vh;
+}
+
+/* Inherited from ancestor level 2 (regular) */
+body {
+  margin: 0;
+  background-color: var(--background-color);
+  background: radial-gradient(circle at top, #1a0040, #0d1117 70%);
+  background-attachment: fixed;
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-color);
+  min-height: 100vh;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 0px;
+  margin-left: 0px;
+  background-image: radial-gradient(circle at center top, rgb(26, 0, 64), rgb(13, 17, 23) 70%);
+  background-position-x: initial;
+  background-position-y: initial;
+  background-size: initial;
+  background-repeat: initial;
+  background-origin: initial;
+  background-clip: initial;
+  background-color: initial;
+  background-attachment: fixed;
+  font-family: Poppins, sans-serif;
+  color: var(--text-color);
+  min-height: 100vh;
+}
+
+/* Inherited from ancestor level 3 (user-agent) */
+html {
+  display: block;
+}
+
+/* Inherited from ancestor level 3 (user-agent) */
+:root {
+  view-transition-name: root;
+}
+
+/* Inherited from ancestor level 3 (regular) */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Inherited from ancestor level 3 (regular) */
+* {
+  box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --button-hover: #4338ca;
+  --card-background: #161b22;
+  --border-color: #30363d;
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --button-hover: #4338ca;
+  --card-background: #161b22;
+  --border-color: #30363d;
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --background-color: #0c0d12;
+  --box-background: rgba(18, 20, 27, 0.7);
+  --text-color: #d1d5db;
+  --heading-color: #f9fafb;
+  --placeholder-color: #6b7280;
+  --input-border: #374151;
+  --input-focus-glow: #8b5cf6;
+  --button-background: #8b5cf6;
+  --button-hover: #7c3aed;
+  --button-active: #6d28d9;
+  --error-bg: #fee2e2;
+  --error-border: #fca5a5;
+  --error-text: #ef4444;
+  --link-color: #a78bfa;
+  --link-hover: #8b5cf6;
+  --grid-line-color: rgba(255, 255, 255, 0.03);
+  --gradient-start: #8b5cf6;
+  --gradient-end: #a78bfa;
+  --background-color: #0c0d12;
+  --box-background: rgba(18, 20, 27, 0.7);
+  --text-color: #d1d5db;
+  --heading-color: #f9fafb;
+  --placeholder-color: #6b7280;
+  --input-border: #374151;
+  --input-focus-glow: #8b5cf6;
+  --button-background: #8b5cf6;
+  --button-hover: #7c3aed;
+  --button-active: #6d28d9;
+  --error-bg: #fee2e2;
+  --error-border: #fca5a5;
+  --error-text: #ef4444;
+  --link-color: #a78bfa;
+  --link-hover: #8b5cf6;
+  --grid-line-color: rgba(255, 255, 255, 0.03);
+  --gradient-start: #8b5cf6;
+  --gradient-end: #a78bfa;
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --background-color: #0c0d12;
+  --box-background: rgba(18, 20, 27, 0.7);
+  --text-color: #d1d5db;
+  --heading-color: #f9fafb;
+  --placeholder-color: #6b7280;
+  --input-border: #374151;
+  --input-background: rgba(255, 255, 255, 0.05);
+  --input-focus-glow: #8b5cf6;
+  --button-background: #8b5cf6;
+  --button-hover: #7c3aed;
+  --button-active: #6d28d9;
+  --error-bg: #fee2e2;
+  --error-border: #fca5a5;
+  --error-text: #ef4444;
+  --link-color: #a78bfa;
+  --link-hover: #8b5cf6;
+  --grid-line-color: rgba(255, 255, 255, 0.03);
+  --gradient-start: #8b5cf6;
+  --gradient-end: #a78bfa;
+  --background-color: #0c0d12;
+  --box-background: rgba(18, 20, 27, 0.7);
+  --text-color: #d1d5db;
+  --heading-color: #f9fafb;
+  --placeholder-color: #6b7280;
+  --input-border: #374151;
+  --input-background: rgba(255, 255, 255, 0.05);
+  --input-focus-glow: #8b5cf6;
+  --button-background: #8b5cf6;
+  --button-hover: #7c3aed;
+  --button-active: #6d28d9;
+  --error-bg: #fee2e2;
+  --error-border: #fca5a5;
+  --error-text: #ef4444;
+  --link-color: #a78bfa;
+  --link-hover: #8b5cf6;
+  --grid-line-color: rgba(255, 255, 255, 0.03);
+  --gradient-start: #8b5cf6;
+  --gradient-end: #a78bfa;
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --button-hover-bg: rgba(108, 71, 255, 0.1);
+  --button-primary: #6c47ff;
+  --card-background: #161b22;
+  --border-color: #30363d;
+  --sidebar-bg: #161b22;
+  --sidebar-width-collapsed: 60px;
+  --sidebar-width-expanded: 220px;
+  --danger-color: #ff5858;
+  --header-height: 80px;
+  --logout-gradient: linear-gradient(90deg, #ff5858, #e73827);
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --button-hover-bg: rgba(108, 71, 255, 0.1);
+  --button-primary: #6c47ff;
+  --card-background: #161b22;
+  --border-color: #30363d;
+  --sidebar-bg: #161b22;
+  --sidebar-width-collapsed: 60px;
+  --sidebar-width-expanded: 220px;
+  --danger-color: #ff5858;
+  --header-height: 80px;
+  --logout-gradient: linear-gradient(90deg, #ff5858, #e73827);
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --kb-bg: var(--background-color, #0d1117);
+  --kb-text: var(--text-color, #c9d1d9);
+  --kb-heading: var(--heading-color, #e6edf3);
+  --kb-primary: var(--primary-color, #58a6ff);
+  --kb-card: var(--card-background, #161b22);
+  --kb-border: var(--border-color, #30363d);
+  --kb-bg: var(--background-color, #0d1117);
+  --kb-text: var(--text-color, #c9d1d9);
+  --kb-heading: var(--heading-color, #e6edf3);
+  --kb-primary: var(--primary-color, #58a6ff);
+  --kb-card: var(--card-background, #161b22);
+  --kb-border: var(--border-color, #30363d);
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --card-background: #161b22;
+  --border-color: #30363d;
+  --button-primary: #6c47ff;
+  --delete-color: #f85032;
+  --delete-hover: #e73827;
+  --new-item-gradient: linear-gradient(90deg, #11998e, #38ef7d);
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --card-background: #161b22;
+  --border-color: #30363d;
+  --button-primary: #6c47ff;
+  --delete-color: #f85032;
+  --delete-hover: #e73827;
+  --new-item-gradient: linear-gradient(90deg, #11998e, #38ef7d);
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --card-background: rgba(22, 27, 34, 0.8);
+  --border-color: rgba(48, 54, 61, 0.5);
+  --button-primary: #6c47ff;
+  --chat-bubble-user: var(--button-primary);
+  --chat-bubble-system: rgba(33, 38, 45, 0.8);
+  --chat-bubble-system-text: var(--text-color);
+  --glass-blur: 10px;
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --card-background: rgba(22, 27, 34, 0.8);
+  --border-color: rgba(48, 54, 61, 0.5);
+  --button-primary: #6c47ff;
+  --chat-bubble-user: var(--button-primary);
+  --chat-bubble-system: rgba(33, 38, 45, 0.8);
+  --chat-bubble-system-text: var(--text-color);
+  --glass-blur: 10px;
+  --glass-border: rgba(255, 255, 255, 0.1);
+}
+
+/* Inherited from ancestor level 3 (regular) */
+:root {
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --card-background: #161b22;
+  --border-color: #30363d;
+  --button-primary: #6c47ff;
+  --delete-color: #f85032;
+  --delete-hover: #e73827;
+  --background-color: #0d1117;
+  --text-color: #c9d1d9;
+  --heading-color: #e6edf3;
+  --primary-color: #58a6ff;
+  --primary-gradient: linear-gradient(90deg, #6c47ff, #b147ff);
+  --secondary-gradient: linear-gradient(90deg, #47b2ff, #47d6ff);
+  --card-background: #161b22;
+  --border-color: #30363d;
+  --button-primary: #6c47ff;
+  --delete-color: #f85032;
+  --delete-hover: #e73827;
+}

@@ -1,0 +1,470 @@
+# CodeBox API Endpoints Documentation
+
+Below is a comprehensive list of all API endpoints in the CodeBox backend codebase. This includes all routes defined across the various route files, organized by category. All endpoints are prefixed with `/api` unless otherwise noted (e.g., root routes).
+
+## Base URL
+```
+http://localhost:5000
+```
+
+## Authentication
+Most endpoints require JWT authentication via `Authorization: Bearer <token>` header.
+
+## Root Routes (No `/api` prefix)
+
+### GET /
+Returns a welcome message and API info.
+- **Response:** JSON with message, version, status, timestamp, chatbot info.
+
+### GET /health
+Health check endpoint.
+- **Response:** JSON with status, timestamp, uptime, memory, environment.
+
+## Authentication Endpoints (`/api/auth`)
+
+### POST /auth/register
+Register a new user.
+- **Body:** `{ name, email, password, role }`
+- **Response:** User data and success message.
+
+### POST /auth/login
+Login user and get JWT token.
+- **Body:** `{ email, password }`
+- **Response:** JWT token and user data.
+
+### GET /auth/profile
+Get current user profile (Authenticated).
+- **Response:** User profile data.
+
+### PUT /auth/profile
+Update user profile (Authenticated).
+- **Body:** Profile update data.
+- **Response:** Updated user data.
+
+### GET /auth/users
+Get all users (Authenticated).
+- **Response:** Array of user objects.
+
+### GET /auth/users/:id
+Get user by ID (Authenticated).
+- **Response:** User object.
+
+## Project Endpoints (`/api/projects`)
+
+### GET /projects
+Get all projects for the authenticated user (Authenticated).
+- **Response:** Array of project objects.
+
+### POST /projects
+Create a new project (Authenticated, Project Manager role).
+- **Body:** `{ title, description, team }`
+- **Response:** Created project data.
+
+### PUT /projects/:id
+Update a project (Authenticated, Project Manager role).
+- **Body:** Project update data.
+- **Response:** Updated project data.
+
+### DELETE /projects/:id
+Delete a project (Authenticated, Project Manager role).
+- **Response:** Success message.
+
+### GET /projects/:projectId/productBacklog
+Get product backlogs for a project (Authenticated).
+- **Response:** Array of product backlog items.
+
+### POST /projects/:projectId/productBacklog
+Create a product backlog item (Authenticated).
+- **Body:** Product backlog data.
+- **Response:** Created item.
+
+### PUT /projects/:projectId/productBacklog/:productBacklogId
+Update a product backlog item (Authenticated).
+- **Body:** Update data.
+- **Response:** Updated item.
+
+### DELETE /projects/:projectId/productBacklog/:productBacklogId
+Delete a product backlog item (Authenticated).
+- **Response:** Success message.
+
+## Task Endpoints (`/api/tasks`)
+
+### GET /tasks/:projectId
+Get all tasks for a project (Authenticated).
+- **Response:** Array of task objects.
+
+### GET /tasks/task/:taskId
+Get a specific task by ID (Authenticated).
+- **Response:** Task object.
+
+### GET /tasks/user/:userId
+Get tasks assigned to a user (Authenticated).
+- **Response:** Array of task objects.
+
+### POST /tasks/:projectId
+Create a new task (Authenticated, Task Assigner role).
+- **Body:** Task data.
+- **Response:** Created task.
+
+### PUT /tasks/task/:taskId
+Update a task (Authenticated, Task Assigner role).
+- **Body:** Task update data.
+- **Response:** Updated task.
+
+### DELETE /tasks/task/:taskId
+Delete a task (Authenticated, Task Assigner role).
+- **Response:** Success message.
+
+### PATCH /tasks/task/:taskId/status
+Update task status (Authenticated).
+- **Body:** `{ status }`
+- **Response:** Updated task.
+
+## Sprint Endpoints (`/api/projects/:projectId/sprints`)
+
+### GET /projects/:projectId/sprints
+Get sprints for a project (Authenticated).
+- **Response:** Array of sprint objects.
+
+### POST /projects/:projectId/sprints
+Create a sprint (Authenticated).
+- **Body:** Sprint data.
+- **Response:** Created sprint.
+
+### PUT /projects/:projectId/sprints/:sprintId
+Update a sprint (Authenticated).
+- **Body:** Sprint update data.
+- **Response:** Updated sprint.
+
+### DELETE /projects/:projectId/sprints/:sprintId
+Delete a sprint (Authenticated).
+- **Response:** Success message.
+
+## Product Backlog Endpoints (`/api/product-backlog`)
+
+### GET /product-backlog
+Get product backlogs (Authenticated).
+- **Response:** Array of product backlog items.
+
+### POST /product-backlog
+Create a product backlog item (Authenticated).
+- **Body:** Product backlog data.
+- **Response:** Created item.
+
+### PUT /product-backlog/:productBacklogId
+Update a product backlog item (Authenticated).
+- **Body:** Update data.
+- **Response:** Updated item.
+
+### DELETE /product-backlog/:productBacklogId
+Delete a product backlog item (Authenticated).
+- **Response:** Success message.
+
+## File Endpoints (`/api/files`)
+
+### POST /files/upload
+Upload a file (Authenticated, Multer middleware).
+- **Body:** File upload.
+- **Response:** File metadata.
+
+### GET /files/download/:id
+Download a file (Authenticated).
+- **Response:** File stream.
+
+### GET /files/list
+List uploaded files (Authenticated).
+- **Response:** Array of file objects.
+
+## Chat/Message Endpoints (`/api/chat`)
+
+### POST /chat/rooms
+Create a chat room (Authenticated).
+- **Body:** Chat room data.
+- **Response:** Created room.
+
+### GET /chat/rooms
+Get chat rooms (Authenticated).
+- **Response:** Array of chat rooms.
+
+### POST /chat/messages
+Send a message (Authenticated).
+- **Body:** Message data.
+- **Response:** Created message.
+
+### GET /chat/messages/:chatRoomId
+Get messages for a chat room (Authenticated).
+- **Response:** Array of messages.
+
+## Recommendation Endpoints (`/api/recommendations`)
+
+### GET /recommendations/tasks
+Get task recommendations (Authenticated).
+- **Response:** Array of recommended tasks.
+
+### POST /recommendations/tasks/:taskId/assign/:userId
+Assign a task to a user (Authenticated).
+- **Response:** Assignment confirmation.
+
+## Notification Endpoints (`/api/notifications`)
+
+### POST /notifications
+Create a notification (Authenticated).
+- **Body:** Notification data.
+- **Response:** Created notification.
+
+### GET /notifications
+Get user notifications (Authenticated).
+- **Query:** page, limit, unreadOnly.
+- **Response:** Paginated notifications.
+
+### GET /notifications/unread-count
+Get unread notification count (Authenticated).
+- **Response:** Count.
+
+### PUT /notifications/:id/read
+Mark notification as read (Authenticated).
+- **Response:** Updated notification.
+
+### PUT /notifications/mark-all-read
+Mark all notifications as read (Authenticated).
+- **Response:** Success message.
+
+### DELETE /notifications/:id
+Delete a notification (Authenticated).
+- **Response:** Success message.
+
+## Analytics Endpoints (`/api/analytics`)
+
+### GET /analytics/projects/:projectId
+Get project analytics (Authenticated, Team Manager role).
+- **Query:** startDate, endDate.
+- **Response:** Project analytics data.
+
+### GET /analytics/team-performance
+Get team performance analytics (Authenticated, Team Manager role).
+- **Query:** startDate, endDate.
+- **Response:** Team performance data.
+
+### GET /analytics/sprints/:projectId
+Get sprint metrics (Authenticated, Team Manager role).
+- **Response:** Sprint metrics.
+
+### GET /analytics/dashboard
+Get dashboard overview with role-based data (Authenticated).
+- **Query:** includeArchived (boolean), limit (number, default: 10)
+- **Response:** Role-based dashboard data with dashboardType ('management' or 'personal')
+
+**Management Dashboard (admin, scrum_master, team_lead):**
+```json
+{
+  "success": true,
+  "data": {
+    "dashboardType": "management",
+    "userRole": "admin",
+    "dashboardSummary": {
+      "projects": {
+        "totalProjects": 15,
+        "activeProjects": 12,
+        "archivedProjects": 3
+      },
+      "tasks": {
+        "totalTasks": 245,
+        "completedTasks": 189,
+        "inProgressTasks": 32,
+        "todoTasks": 18,
+        "blockedTasks": 6,
+        "totalStoryPoints": 890,
+        "completedStoryPoints": 654,
+        "completionRate": 77.14
+      },
+      "team": {
+        "totalMembers": 8,
+        "activeMembers": 7,
+        "totalCompletedTasks": 189
+      },
+      "sprints": {
+        "totalSprints": 12,
+        "activeSprints": 2,
+        "completedSprints": 10
+      }
+    },
+    "projectStats": [
+      { "_id": "active", "count": 12 },
+      { "_id": "completed", "count": 3 }
+    ],
+    "recentTasks": [...],
+    "teamPerformance": [...],
+    "dateGenerated": "2024-01-15T10:30:00.000Z"
+  }
+}
+```
+
+**Personal Dashboard (team_member, developer, tester, designer):**
+```json
+{
+  "success": true,
+  "data": {
+    "dashboardType": "personal",
+    "userRole": "developer",
+    "personalSummary": {
+      "myTasks": {
+        "total": 24,
+        "completed": 18,
+        "inProgress": 4,
+        "todo": 1,
+        "blocked": 1,
+        "overdue": 2,
+        "completionRate": 75.0
+      },
+      "myProjects": {
+        "total": 3,
+        "active": 3
+      },
+      "storyPoints": {
+        "total": 85,
+        "completed": 67
+      }
+    },
+    "myTasks": [...],
+    "myProjects": [...],
+    "recentActivity": [...],
+    "overdueTasks": [...],
+    "dateGenerated": "2024-01-15T10:30:00.000Z"
+  }
+}
+```
+
+## GitLab Integration Endpoints (`/api/gitlab`)
+
+### GET /gitlab/projects
+Get user projects from GitLab.
+- **Response:** Array of GitLab projects.
+
+### GET /gitlab/commits
+Get project commits from GitLab.
+- **Response:** Array of commits.
+
+## Landing Chatbot Endpoints (`/api/chatbot`)
+
+### POST /chatbot/message
+Handle chatbot message.
+- **Body:** Message data.
+- **Response:** Chatbot response.
+
+### POST /chatbot/reset
+Reset chatbot conversation.
+- **Response:** Reset confirmation.
+
+### GET /chatbot/status
+Get chatbot status.
+- **Response:** Status data.
+
+## Video Call Endpoints (`/api/calls`)
+
+### POST /calls/initiate
+Initiate a new call (Authenticated).
+- **Body:** Call initiation data.
+- **Response:** Call data.
+
+### POST /calls/:callId/accept
+Accept an incoming call (Authenticated).
+- **Response:** Acceptance confirmation.
+
+### POST /calls/:callId/reject
+Reject an incoming call (Authenticated).
+- **Response:** Rejection confirmation.
+
+### POST /calls/:callId/end
+End a call (Authenticated).
+- **Response:** End confirmation.
+
+### POST /calls/:callId/screen-share/start
+Start screen sharing (Authenticated).
+- **Response:** Start confirmation.
+
+### POST /calls/:callId/screen-share/stop
+Stop screen sharing (Authenticated).
+- **Response:** Stop confirmation.
+
+### GET /calls/:callId
+Get call information (Authenticated).
+- **Response:** Call data.
+
+### GET /calls/active
+Get active calls for user (Authenticated).
+- **Response:** Array of active calls.
+
+### GET /calls/history
+Get call history for user (Authenticated).
+- **Response:** Array of past calls.
+
+## WebSocket Events (via Socket.IO)
+
+### Client to Server Events
+- `authenticate`: Authenticate with JWT token.
+- `joinRoom`: Join a chat room.
+- `joinProject`: Join a project room.
+- `joinCall`: Join a call room.
+- `leaveCall`: Leave a call room.
+- `screenShareOffer`: Send screen share offer.
+- `screenShareAnswer`: Send screen share answer.
+- `screenShareIceCandidate`: Send screen share ICE candidate.
+- `webrtc-offer`: Send WebRTC offer.
+- `webrtc-answer`: Send WebRTC answer.
+- `webrtc-ice-candidate`: Send WebRTC ICE candidate.
+- `rtcOffer`: Alternative WebRTC offer.
+- `rtcAnswer`: Alternative WebRTC answer.
+- `rtcIceCandidate`: Alternative WebRTC ICE candidate.
+- `toggleMedia`: Toggle media (video/audio).
+- `readyToReceive`: Ready to receive media.
+- `incomingCall`: Notify incoming call.
+- `callAccepted`: Notify call accepted.
+- `callRejected`: Notify call rejected.
+- `callEnded`: Notify call ended.
+- `participantLeft`: Notify participant left.
+- `chatMessage`: Send chat message.
+- `taskUpdate`: Update task.
+- `typing`: Send typing indicator.
+- `userOnline`: Set user online.
+- `disconnect`: Handle disconnect.
+
+### Server to Client Events
+- `screenShareOffer`: Receive screen share offer.
+- `screenShareAnswer`: Receive screen share answer.
+- `screenShareIceCandidate`: Receive screen share ICE candidate.
+- `webrtc-offer`: Receive WebRTC offer.
+- `webrtc-answer`: Receive WebRTC answer.
+- `webrtc-ice-candidate`: Receive WebRTC ICE candidate.
+- `rtcOffer`: Receive alternative WebRTC offer.
+- `rtcAnswer`: Receive alternative WebRTC answer.
+- `rtcIceCandidate`: Receive alternative WebRTC ICE candidate.
+- `participantMediaToggled`: Notify media toggle.
+- `participantReady`: Notify participant ready.
+- `chatMessage`: Receive chat message.
+- `taskUpdated`: Receive task update.
+- `userTyping`: Receive typing indicator.
+- `userStatus`: Receive user status.
+- `participantDisconnected`: Notify participant disconnect.
+- `auth_error`: Authentication error.
+
+## Rate Limiting
+- General: 100 requests per 15 minutes.
+- Auth: 5 requests per 15 minutes.
+- API: Varies by endpoint.
+- File uploads: 10 requests per minute.
+- Chat: 30 requests per minute.
+
+## Error Handling
+Standard error responses with status, message, and errors array.
+
+## Status Codes
+- 200: Success
+- 201: Created
+- 400: Bad Request
+- 401: Unauthorized
+- 403: Forbidden
+- 404: Not Found
+- 429: Too Many Requests
+- 500: Internal Server Error
+
+This documentation covers all endpoints extracted from the route files and index.js. For detailed request/response schemas, refer to the controller implementations.

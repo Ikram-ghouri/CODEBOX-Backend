@@ -1,0 +1,35 @@
+{
+  "name": "@scrumtool/visualization-service",
+  "version": "1.0.0",
+  "description": "Advanced data visualization service for Scrum Reporting Tool",
+  "main": "ChartConfigService.js",
+  "dependencies": {
+    "d3": "^7.8.5",
+    "d3-selection": "^3.0.0",
+    "d3-scale": "^4.0.2",
+    "d3-axis": "^3.0.0",
+    "d3-shape": "^3.2.0",
+    "d3-time": "^3.1.0",
+    "d3-time-format": "^4.1.0",
+    "jsdom": "^23.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "@types/d3": "^7.4.3"
+  },
+  "scripts": {
+    "test": "jest",
+    "install-deps": "npm install"
+  },
+  "keywords": [
+    "scrum",
+    "agile", 
+    "charts",
+    "visualization",
+    "d3",
+    "chartjs",
+    "reporting"
+  ],
+  "author": "Scrum Reporting Tool",
+  "license": "MIT"
+}
